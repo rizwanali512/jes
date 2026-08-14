@@ -43,6 +43,9 @@ document.addEventListener("DOMContentLoaded", () => {
     hamburger.setAttribute("aria-expanded", String(isOpen));
   });
 
+  const navClose = document.getElementById("navClose");
+  if (navClose) navClose.addEventListener("click", closeMenu);
+
   navLinks.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", closeMenu);
   });
